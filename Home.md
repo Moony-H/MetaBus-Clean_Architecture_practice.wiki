@@ -10,7 +10,7 @@ Welcome to the MetaBus-Clean_Architecture_practice wiki!
 
 <br/>
 
-* 1 [Domain](https://github.com/Moony-H/MetaBus-Clean_Architecture_practice/wiki/1.-Domain)
+* [1. Domain](https://github.com/Moony-H/MetaBus-Clean_Architecture_practice/wiki/1.-Domain)
 
 <br/>
 
